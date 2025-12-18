@@ -15,12 +15,12 @@ For example, a `Song` and a `MediaItem` have an inheritance relationship because
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. Composition because a car has an engine. The engine is a part of the car but is not a type of car.
+2. Inheritance because dog is a type of animal
+3. Composition a class room can have many students
+4. Inheritance because a square can be a type of rectangle
+5. Composition because a computer has a CPU as one of its components.
+6. Composition because a manger can have many employee
 
 ---
 
@@ -32,7 +32,9 @@ In your own words, explain what polymorphism means and why it is useful. Use the
 
 ### Response 2
 
-Your response...
+`Polymorphism` means that different classes can share the same method name but have different implementations of that method. This allows objects to be treated as instances of a common base class while still behaving differently.
+
+In the `MediaItem` example, `Song`, `Podcast`, and `Audiobook` all extend `MediaItem` and each has its own `play()` method. Even though they all respond to `play()`, each class plays its media in a different way. This is useful because it allows code to be more flexible and reusable—such as calling `play()` on any MediaItem without needing to know its specific type.
 
 ---
 
@@ -46,6 +48,6 @@ b) Give an example of when you would want to use a static property or method ins
 
 ### Response 3
 
-a) Your response...
+a) `An instance property or method` belongs to a specific object created from a class, and each instance has its own copy. A `static property or method` belongs to the class itself and is shared across all instances.
 
-b) Your response...
+b) You would use a` static property or method` when the data or behavior should apply to the class as a whole rather than to individual objects. For example, a static method could be used to keep track of how many `Employee` objects have been created, since that information does not belong to any one employee but to the class itself.
